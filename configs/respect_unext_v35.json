@@ -1,0 +1,25 @@
+{
+  "model": {
+    "input_shape": [160, 160, 32, 3],
+    "phase_order": ["P0_pre_contrast", "P1_early_post_contrast", "P2_late_post_contrast"],
+    "stem_channels": 12,
+    "stage_widths": [12, 24, 44, 60],
+    "bridge_channels": 88,
+    "prototypes": 8,
+    "support_anchors": 1,
+    "token_heads": 1,
+    "token_mlp_ratio": 2.0,
+    "normalization": {
+      "spatial_path": "GroupNorm",
+      "token_path": "LayerNorm"
+    },
+    "decoder_residual_attention": ["dec4", "dec3"],
+    "deployment_parameters": 975000,
+    "conv_gflops_per_volume": 0.877
+  },
+  "scope": {
+    "task": "lesion-centered 3D breast DCE-MRI tumor mask recovery",
+    "not_for": ["full breast lesion search", "autonomous diagnosis", "clinical deployment"]
+  }
+}
+

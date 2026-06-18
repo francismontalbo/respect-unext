@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying ResPECT-UNeXt manuscript."
+title: "ResPECT-UNeXt"
+authors:
+  - family-names: "Montalbo"
+    given-names: "Francis"
+repository-code: "https://github.com/francismontalbo/respect-unext"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-06-18"
+
