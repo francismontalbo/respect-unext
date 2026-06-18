@@ -1,5 +1,9 @@
 # ResPECT-UNeXt
 
+<p align="center">
+  <img src="docs/assets/readme_banner.svg" alt="ResPECT-UNeXt overview banner" width="100%">
+</p>
+
 ResPECT-UNeXt is a TensorFlow/Keras implementation of a lightweight 3D network for lesion-centered breast dynamic contrast-enhanced MRI (DCE-MRI) tumor segmentation.
 
 The package is organized for three common uses:
@@ -9,6 +13,26 @@ The package is organized for three common uses:
 3. Reproduce the deployment pathway when paired with the retained weights, split files, and deployment records from the study.
 
 This repository supports segmentation inside an already supplied lesion-focused crop. It does not perform full-breast lesion detection, crop generation, diagnosis, or clinical decision making.
+
+## Visual Overview
+
+The architecture protects triphasic enhancement evidence early, forms a compact lesion-support estimate at the bridge, transports context around that support, and returns the refined signal to the decoder for dense mask recovery.
+
+<p align="center">
+  <img src="docs/assets/architecture_flow.svg" alt="ResPECT-UNeXt architecture flow" width="100%">
+</p>
+
+The deployment utilities follow the same high-level inference path used for lesion-centered MinCrop volumes.
+
+<p align="center">
+  <img src="docs/assets/deployment_pathway.svg" alt="ResPECT-UNeXt deployment pathway" width="100%">
+</p>
+
+The reference model is designed to keep the 3D model compact while preserving strong internal overlap performance under the shared benchmark protocol.
+
+<p align="center">
+  <img src="docs/assets/performance_efficiency.svg" alt="ResPECT-UNeXt accuracy and parameter count comparison" width="100%">
+</p>
 
 ## Model Summary
 
